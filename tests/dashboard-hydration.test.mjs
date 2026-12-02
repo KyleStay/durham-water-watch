@@ -74,7 +74,14 @@ test('official stage duration and contributing readings share a date axis', () =
 test('stage changes render appropriate guidance without requiring Stage 2 content', () => {
   for (const value of [1, 2, 3, 4, null]) {
     const data = structuredClone(snapshot);
-    data.stage.value = value;
+    data.stage = {
+      ...data.stage,
+      value,
+      effectiveDate: '2026-06-15',
+      verifiedAt: data.generatedAt,
+      retrievalStatus: 'verified',
+      validationResult: 'accepted',
+    };
     const html = renderToString(createElement(WaterWatch, { snapshot: data }));
     const dom = new JSDOM(html);
     const guide = dom.window.document.querySelector('#restriction-levels');
@@ -91,7 +98,7 @@ test('stage changes render appropriate guidance without requiring Stage 2 conten
     assert.match(rows[2].textContent, /Hand and drip landscape watering also stop.*container plants.*commercial plants for sale/);
     assert.match(rows[3].textContent, /Vehicle washing stops.*minimum health and safety/);
     assert.equal(dom.window.document.querySelectorAll('.drought-level-table tbody tr').length, 6);
-    if (value === 2 && data.stage.effectiveDate) {
+    if (value === 2) {
       const briefing = dom.window.document.querySelector('.restriction-brief');
       const start = briefing.querySelector('.stage-since time');
       assert.match(start.parentElement.textContent, /In effect since/);
@@ -112,9 +119,10 @@ test('stage changes render appropriate guidance without requiring Stage 2 conten
 
 test('stale Stage 2 links to the City instead of offering stage-specific actions', () => {
   const data = structuredClone(snapshot);
-  data.stage = { ...data.stage, value: 2, retrievalStatus: 'failed' };
+  data.stage = { ...data.stage, value: 2, effectiveDate: '2026-06-15', retrievalStatus: 'failed' };
   const dom = new JSDOM(renderToString(createElement(WaterWatch, { snapshot: data })));
   const briefing = dom.window.document.querySelector('.restriction-brief');
+  assert.match(briefing.querySelector('.stage-since').textContent, /Effective date June 15, 2026/);
   assert.match(briefing.textContent, /Stage 2.*Stale.*Check the City’s current water-use rules/);
   assert.equal(briefing.querySelector('.restriction-brief-cta').href, data.stage.sourceUrl);
   assert.equal(dom.window.document.querySelector('.chart-stage-period'), null);
