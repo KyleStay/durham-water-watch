@@ -67,8 +67,8 @@
       "sha256": "81b7cbfaeb970611572256aba0e313425beb3809f6426f63750696c15d9c756b"
     },
     "data/quarantine.json": {
-      "bytes": 33470,
-      "sha256": "6913af9dd12a8705b4f66d85e898c99f2d7609cb4e71d9ce3669fe307f58b205"
+      "bytes": 33611,
+      "sha256": "0a5848b72194cf5a4201218cd8d9c7e68773ce2db94c3ed4b015c44b45780dc7"
     },
     "eslint.config.mjs": {
       "bytes": 465,
@@ -91,20 +91,20 @@
       "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde"
     },
     "public/data/dashboard.json": {
-      "bytes": 19743,
-      "sha256": "55f1c3f1d22b6906f15c5df1b6b943584263a00dd34be82b640d6106c08141a1"
+      "bytes": 19516,
+      "sha256": "ca0b6e0fbdc52a696337fe9d576074ef5a62121f1eae894377b0c3a7f7b2afa9"
     },
     "public/data/history.json": {
-      "bytes": 369472,
-      "sha256": "46a05df7d43c29ec25bb83072926cc0ca9f2648cb1659afdfd7527c7d77aace0"
+      "bytes": 372668,
+      "sha256": "4fd77818e470ede1ddf89943fd98b13103b64d0d0c43d727dd268159c4e855c0"
     },
     "public/data/rainfall-forecast.png": {
-      "bytes": 20742,
-      "sha256": "b88f283664a81f7378ff2ebaa31b98e67cd536e9d4ca878b0eaa7badfe018510"
+      "bytes": 27003,
+      "sha256": "84ca7a514ec7fb9697982200b7ffb1b43e65fbdd6674de3a9bf5e38d2a6772c9"
     },
     "public/data/streamflow-history.json": {
-      "bytes": 245874,
-      "sha256": "75fc689268fd36d6b36cb7bb9f84232ff92a8d3ed37cb3fad0ed1356eb5a22ba"
+      "bytes": 245976,
+      "sha256": "9067b7615d5cc0c3b00779ba3235d402ec44741469e00eef612abb3c04fdea87"
     },
     "public/og.png": {
       "bytes": 1751932,
@@ -342,11 +342,11 @@
     },
     ".vite/manifest.json": {
       "bytes": 2575,
-      "sha256": "516fa499e0d80b1e2486ad1c7241cab2dc795e06c2acec7792d5c3ce9282b02a"
+      "sha256": "a6e53171d72fc3a47312740e7ac4c671494c1e85de0ef6493baf2b51fc7f71c7"
     },
     "404.html": {
-      "bytes": 230956,
-      "sha256": "a17681f017c5f36d913b45e0a545671994d0546be9d7e021d3ebe30f5926e382"
+      "bytes": 248058,
+      "sha256": "9e70fb78f47f845fd090a57af615978d9eaaf9efc0716446db8d19cbc7e5d531"
     },
     "_headers": {
       "bytes": 131,
@@ -356,13 +356,13 @@
       "bytes": 190109,
       "sha256": "2a1edf81f32a49b1eacafc3546b371bca024c82a9191836e274d90890212e9df"
     },
-    "_next/static/chunks/index-BlhFkUeJ.js": {
+    "_next/static/chunks/index-B7G6JyD-.js": {
       "bytes": 108785,
-      "sha256": "cb52015e8e51ba5712fd55df846ae04c9771b50965248604974f1a05aadd19b5"
+      "sha256": "7ad0e1e36b5e4520103b4c605111dffd94975463b75e2ca4f24ed4a3d18b8fd2"
     },
-    "_next/static/chunks/layout-segment-context-CU4Hya6x.js": {
+    "_next/static/chunks/layout-segment-context-ChREYLQg.js": {
       "bytes": 496,
-      "sha256": "7c29fc4057300c3ff8e0811a59a517485401fde075ffbec2be885262ffe1b30b"
+      "sha256": "09c0e6b9ffe4cd046017d203a197e15c016eff3db44b463bb554870c3cbcb2fc"
     },
     "_next/static/chunks/leaflet-src-CglwsnG5.js": {
       "bytes": 148747,
@@ -372,49 +372,49 @@
       "bytes": 716,
       "sha256": "580ad8c58061a4dde99bde0a56905e382f0568516ee2f5b84dbfb52085709021"
     },
-    "_next/static/chunks/vinext-Bh5liaXT.js": {
+    "_next/static/chunks/vinext-D2gcH0Bt.js": {
       "bytes": 111758,
-      "sha256": "4d71a51ff24c90cd41aa00c76962d40c7549b4de456537894464d91c2bf1bb75"
+      "sha256": "afc4f22f71b4b6122abcf0bd7c23370f1a3a5a1eb2745704c1aa0dd9d33ae71f"
     },
-    "_next/static/chunks/water-watch-BTpyHS96.js": {
-      "bytes": 486454,
-      "sha256": "73d272565687c70610b215d6d13d73f651ad17b6c61f27b554a9dbeb0bc452dd"
+    "_next/static/chunks/water-watch-Cmq2IKgi.js": {
+      "bytes": 488664,
+      "sha256": "806fe488601c90af70292177e3ae015c2cda9bf450b8f6517e78fe174acfef0f"
     },
-    "_next/static/chunks/watershed-map-engine-DviymTaG.js": {
+    "_next/static/chunks/watershed-map-engine-Cpt6OWVG.js": {
       "bytes": 4108,
-      "sha256": "fa7747873dd90e166b7673c44e7b543bd2bab638e394b5ed07f6b148cfe3c91d"
+      "sha256": "72877ed4a904bfacfd08fbae61972ea26effdf5afa72333e732e00fc9fd61776"
     },
     "_next/static/css/index.BCvxGbJq.css": {
       "bytes": 170727,
       "sha256": "f50ac0549948474cc7a029fca7dd78887964a9ddcb64f3ebbd590f46de56b567"
     },
-    "_next/static/f58295f8-b917-45ae-82d3-af2a33d723b7/_buildManifest.js": {
+    "_next/static/ff256f73-724f-42eb-a627-56275a7e8b8d/_buildManifest.js": {
       "bytes": 159,
       "sha256": "47f02b34be6dc481257b6efce4c19e19111f37ef5c437f8ffed44f0da97fa9bb"
     },
-    "_next/static/f58295f8-b917-45ae-82d3-af2a33d723b7/_ssgManifest.js": {
+    "_next/static/ff256f73-724f-42eb-a627-56275a7e8b8d/_ssgManifest.js": {
       "bytes": 76,
       "sha256": "653f3e53e89b4f8548ff86c19e92bb3c6b84b6be7485a320b1e00893ed877479"
     },
     "data/dashboard.json": {
-      "bytes": 19743,
-      "sha256": "55f1c3f1d22b6906f15c5df1b6b943584263a00dd34be82b640d6106c08141a1"
+      "bytes": 19516,
+      "sha256": "ca0b6e0fbdc52a696337fe9d576074ef5a62121f1eae894377b0c3a7f7b2afa9"
     },
     "data/history.json": {
-      "bytes": 369472,
-      "sha256": "46a05df7d43c29ec25bb83072926cc0ca9f2648cb1659afdfd7527c7d77aace0"
+      "bytes": 372668,
+      "sha256": "4fd77818e470ede1ddf89943fd98b13103b64d0d0c43d727dd268159c4e855c0"
     },
     "data/rainfall-forecast.png": {
-      "bytes": 20742,
-      "sha256": "b88f283664a81f7378ff2ebaa31b98e67cd536e9d4ca878b0eaa7badfe018510"
+      "bytes": 27003,
+      "sha256": "84ca7a514ec7fb9697982200b7ffb1b43e65fbdd6674de3a9bf5e38d2a6772c9"
     },
     "data/streamflow-history.json": {
-      "bytes": 245874,
-      "sha256": "75fc689268fd36d6b36cb7bb9f84232ff92a8d3ed37cb3fad0ed1356eb5a22ba"
+      "bytes": 245976,
+      "sha256": "9067b7615d5cc0c3b00779ba3235d402ec44741469e00eef612abb3c04fdea87"
     },
     "index.html": {
-      "bytes": 230956,
-      "sha256": "a17681f017c5f36d913b45e0a545671994d0546be9d7e021d3ebe30f5926e382"
+      "bytes": 248058,
+      "sha256": "9e70fb78f47f845fd090a57af615978d9eaaf9efc0716446db8d19cbc7e5d531"
     },
     "og.png": {
       "bytes": 1751932,
@@ -422,7 +422,7 @@
     },
     "vinext-client-entry-manifest.json": {
       "bytes": 65,
-      "sha256": "444aff5b94b5d34e47a2b0cfeb705d99b7aaaafe69de2975add2e976a402ac66"
+      "sha256": "b41eeb8c91da0a065617105da708c96a59e62f8e1ee3f820ec9ceabb9e81352b"
     }
   }
 }
