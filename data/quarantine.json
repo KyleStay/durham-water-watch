@@ -6,25 +6,6 @@
     ],
     "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
     "reason": "Unexpected official response (403)",
-    "receivedAt": "2026-10-07T10:03:20.239Z",
-    "disposition": "rejected; last-known-good value preserved"
-  },
-  {
-    "metrics": [
-      "stage"
-    ],
-    "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
-    "reason": "Unexpected official response (403)",
-    "receivedAt": "2026-10-08T10:02:20.438Z",
-    "disposition": "rejected; last-known-good value preserved"
-  },
-  {
-    "metrics": [
-      "reservoirs.michie",
-      "reservoirs.little"
-    ],
-    "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-    "reason": "Unexpected official response (403)",
     "receivedAt": "2026-10-08T10:02:20.438Z",
     "disposition": "rejected; last-known-good value preserved"
   },
@@ -970,6 +951,27 @@
     "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
     "reason": "fetch failed",
     "receivedAt": "2026-12-07T11:00:16.970Z",
+    "disposition": "rejected; last-known-good ten-year average preserved"
+  },
+  {
+    "metrics": [
+      "supply.accessible",
+      "supply.belowIntakes",
+      "supply.quarry",
+      "supply.total"
+    ],
+    "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+    "reason": "Unexpected official response (403)",
+    "receivedAt": "2026-12-08T11:05:02.136Z",
+    "disposition": "rejected; last-known-good value preserved"
+  },
+  {
+    "metrics": [
+      "streamflowHistory.flat.tenYearAverage"
+    ],
+    "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
+    "reason": "fetch failed",
+    "receivedAt": "2026-12-08T11:05:02.136Z",
     "disposition": "rejected; last-known-good ten-year average preserved"
   }
 ]
