@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "updatedAt": "2026-12-08T11:05:02.136Z",
+  "updatedAt": "2026-12-09T11:05:39.754Z",
   "stations": {
     "flat": {
       "site": "02085500",
@@ -9,7 +9,7 @@
       "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
       "historicalPeriod": "1926–2026",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -2059,7 +2059,7 @@
         },
         {
           "date": "2026-12-08",
-          "currentYear": null,
+          "currentYear": 181,
           "historicalMean": 110,
           "historicalSampleYears": 101
         },
@@ -2212,7 +2212,7 @@
         "status": "stale",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
         "verifiedAt": "2026-12-07T11:00:16.970Z",
-        "checkedAt": "2026-12-08T11:05:02.136Z",
+        "checkedAt": "2026-12-09T11:05:39.754Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -4779,9 +4779,9 @@
             "provisionalCount": 0
           }
         ],
-        "note": "The ten-year USGS average could not be refreshed: fetch failed"
+        "note": "The ten-year USGS average could not be refreshed: Request timed out after 15000 ms"
       },
-      "checkedAt": "2026-12-08T11:05:02.136Z"
+      "checkedAt": "2026-12-09T11:05:39.754Z"
     },
     "little": {
       "site": "0208521324",
@@ -4789,7 +4789,7 @@
       "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
       "historicalPeriod": "1988–2026",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -6839,7 +6839,7 @@
         },
         {
           "date": "2026-12-08",
-          "currentYear": null,
+          "currentYear": 48.8,
           "historicalMean": 42,
           "historicalSampleYears": 39
         },
@@ -6991,8 +6991,8 @@
         "units": "ft³/s",
         "status": "fresh",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
-        "verifiedAt": "2026-12-08T11:05:02.136Z",
-        "checkedAt": "2026-12-08T11:05:02.136Z",
+        "verifiedAt": "2026-12-09T11:05:39.754Z",
+        "checkedAt": "2026-12-09T11:05:39.754Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -9560,7 +9560,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-08T11:05:02.136Z"
+      "checkedAt": "2026-12-09T11:05:39.754Z"
     }
   }
 }
