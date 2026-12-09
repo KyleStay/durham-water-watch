@@ -5,151 +5,147 @@
     "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
     "observedAt": "2026-06-15",
     "effectiveDate": "2026-06-15",
-    "verifiedAt": "2026-12-08T11:05:02.136Z",
+    "verifiedAt": "2026-12-09T11:05:39.754Z",
     "status": "fresh",
     "retrievalStatus": "verified",
     "validationResult": "accepted",
     "previousValue": null,
-    "checkedAt": "2026-12-08T11:05:02.136Z",
+    "checkedAt": "2026-12-09T11:05:39.754Z",
     "retrievalMethod": "official-page-text",
     "sourceEvidence": {
-      "retrievedAt": "2026-12-08T11:04:32.955Z",
-      "sha256": "4367af24df9204965d49e62258e97b974d8d146f172d29c8c650f8a157adc049"
+      "retrievedAt": "2026-12-09T11:05:24.675Z",
+      "sha256": "937ff3b53025d73182af601c7db528d294e96220c2eaeca7a08d557ce1886e21"
     },
     "lastCheckMethod": "official-page-text"
   },
   "reservoirStorage": {
-    "value": 34,
+    "value": 43,
     "units": "%",
     "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
-    "observedAt": "2026-12-06",
-    "verifiedAt": "2026-12-08T11:05:02.136Z",
+    "observedAt": "2026-12-07",
+    "verifiedAt": "2026-12-09T11:05:39.754Z",
     "status": "fresh",
     "retrievalStatus": "verified",
     "validationResult": "accepted",
     "retrievalMethod": "official-page-text",
-    "checkedAt": "2026-12-08T11:05:02.136Z",
+    "checkedAt": "2026-12-09T11:05:39.754Z",
     "lastCheckMethod": "official-page-text",
     "sourceEvidence": {
-      "retrievedAt": "2026-12-08T11:04:32.955Z",
-      "sha256": "4367af24df9204965d49e62258e97b974d8d146f172d29c8c650f8a157adc049"
+      "retrievedAt": "2026-12-09T11:05:24.675Z",
+      "sha256": "937ff3b53025d73182af601c7db528d294e96220c2eaeca7a08d557ce1886e21"
     },
     "previousValue": 34
   },
   "supply": {
     "accessible": {
-      "value": 109,
+      "value": 138,
       "units": "days",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "observedAt": "2026-12-03",
-      "verifiedAt": "2026-12-07T11:00:16.970Z",
-      "status": "stale",
-      "retrievalStatus": "failed",
-      "validationResult": "rejected",
-      "previousValue": 107,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
+      "status": "fresh",
+      "retrievalStatus": "verified",
+      "validationResult": "accepted",
+      "previousValue": 109,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-07T10:55:43Z",
-        "sha256": "a7681e438feefbf10a0e16ac4e6d9eadb2557785ce0c3007606f09cde5ee7508"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "1409973e454f6c81f4b03cbcde75d7d5c8a1fc0f0761c918c0bb0c11362cd8c6"
       },
-      "lastCheckMethod": "direct",
-      "note": "The official source could not be refreshed: Unexpected official response (403)"
+      "lastCheckMethod": "official-page-text"
     },
     "belowIntakes": {
-      "value": 63,
+      "value": 64,
       "units": "days",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "observedAt": "2026-12-03",
-      "verifiedAt": "2026-12-07T11:00:16.970Z",
-      "status": "stale",
-      "retrievalStatus": "failed",
-      "validationResult": "rejected",
-      "previousValue": 62,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
+      "status": "fresh",
+      "retrievalStatus": "verified",
+      "validationResult": "accepted",
+      "previousValue": 63,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-07T10:55:43Z",
-        "sha256": "a7681e438feefbf10a0e16ac4e6d9eadb2557785ce0c3007606f09cde5ee7508"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "1409973e454f6c81f4b03cbcde75d7d5c8a1fc0f0761c918c0bb0c11362cd8c6"
       },
-      "lastCheckMethod": "direct",
-      "note": "The official source could not be refreshed: Unexpected official response (403)"
+      "lastCheckMethod": "official-page-text"
     },
     "quarry": {
       "value": 17,
       "units": "days",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "observedAt": "2026-12-03",
-      "verifiedAt": "2026-12-07T11:00:16.970Z",
-      "status": "stale",
-      "retrievalStatus": "failed",
-      "validationResult": "rejected",
-      "previousValue": 16,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
+      "status": "fresh",
+      "retrievalStatus": "verified",
+      "validationResult": "accepted",
+      "previousValue": 17,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-07T10:55:43Z",
-        "sha256": "a7681e438feefbf10a0e16ac4e6d9eadb2557785ce0c3007606f09cde5ee7508"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "1409973e454f6c81f4b03cbcde75d7d5c8a1fc0f0761c918c0bb0c11362cd8c6"
       },
-      "lastCheckMethod": "direct",
-      "note": "The official source could not be refreshed: Unexpected official response (403)"
+      "lastCheckMethod": "official-page-text"
     },
     "total": {
-      "value": 189,
+      "value": 219,
       "units": "days",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "observedAt": "2026-12-03",
-      "verifiedAt": "2026-12-07T11:00:16.970Z",
-      "status": "stale",
-      "retrievalStatus": "failed",
-      "validationResult": "rejected",
-      "previousValue": 185,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
+      "status": "fresh",
+      "retrievalStatus": "verified",
+      "validationResult": "accepted",
+      "previousValue": 189,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-07T10:55:43Z",
-        "sha256": "a7681e438feefbf10a0e16ac4e6d9eadb2557785ce0c3007606f09cde5ee7508"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "1409973e454f6c81f4b03cbcde75d7d5c8a1fc0f0761c918c0bb0c11362cd8c6"
       },
-      "lastCheckMethod": "direct",
-      "note": "The official source could not be refreshed: Unexpected official response (403)"
+      "lastCheckMethod": "official-page-text"
     }
   },
   "reservoirs": {
     "michie": {
-      "value": 331.62,
+      "value": 335.82,
       "fullPool": 341,
       "units": "ft msl",
       "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-      "observedAt": "2026-12-06",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "status": "fresh",
       "retrievalStatus": "verified",
       "validationResult": "accepted",
-      "previousValue": 331.92,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "previousValue": 331.62,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-08T11:04:32.955Z",
-        "sha256": "95d9630124b50e465f1f7942c58c9d2a0078d266be0265145af9c1787e178cbd"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "689eda2b5f181177050f641dd208a3d8d1c25399dd2da10d00c458e889a4ca79"
       },
       "lastCheckMethod": "official-page-text"
     },
     "little": {
-      "value": 333.77,
+      "value": 334.29,
       "fullPool": 355,
       "units": "ft msl",
       "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-      "observedAt": "2026-12-06",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "status": "fresh",
       "retrievalStatus": "verified",
       "validationResult": "accepted",
-      "previousValue": 333.85,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "previousValue": 333.77,
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "official-page-text",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-08T11:04:32.955Z",
-        "sha256": "95d9630124b50e465f1f7942c58c9d2a0078d266be0265145af9c1787e178cbd"
+        "retrievedAt": "2026-12-09T11:05:24.675Z",
+        "sha256": "689eda2b5f181177050f641dd208a3d8d1c25399dd2da10d00c458e889a4ca79"
       },
       "lastCheckMethod": "official-page-text"
     }
@@ -159,57 +155,57 @@
     "units": "category",
     "sourceUrl": "https://www.ncdrought.org/",
     "observedAt": "2026-12-01T08:00:00-04:00",
-    "verifiedAt": "2026-12-08T11:05:02.136Z",
+    "verifiedAt": "2026-12-09T11:05:39.754Z",
     "status": "fresh",
     "retrievalStatus": "verified",
     "validationResult": "accepted",
     "previousValue": "D3 · Extreme Drought",
-    "checkedAt": "2026-12-08T11:05:02.136Z",
+    "checkedAt": "2026-12-09T11:05:39.754Z",
     "retrievalMethod": "direct",
     "lastCheckMethod": "direct"
   },
   "streamflow": {
     "flat": {
-      "value": 240,
+      "value": 71.4,
       "units": "ft³/s",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
-      "observedAt": "2026-12-08T05:45:00.000-05:00",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-09T05:45:00.000-05:00",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "status": "fresh",
       "retrievalStatus": "verified",
       "validationResult": "accepted",
-      "previousValue": 7.96,
+      "previousValue": 240,
       "note": "USGS provisional data; subject to revision.",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "direct",
       "lastCheckMethod": "direct"
     },
     "little": {
-      "value": 64.6,
+      "value": 21.1,
       "units": "ft³/s",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
-      "observedAt": "2026-12-08T05:15:00.000-05:00",
-      "verifiedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-09T05:15:00.000-05:00",
+      "verifiedAt": "2026-12-09T11:05:39.754Z",
       "status": "fresh",
       "retrievalStatus": "verified",
       "validationResult": "accepted",
-      "previousValue": 38.5,
+      "previousValue": 64.6,
       "note": "USGS provisional data; subject to revision.",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "retrievalMethod": "direct",
       "lastCheckMethod": "direct"
     }
   },
   "historyStarts": "2026-03-01",
-  "generatedAt": "2026-12-08T11:05:02.136Z",
-  "lastRefreshResult": "verified: stage; verified: reservoir storage percentage; failed: supply.accessible, supply.belowIntakes, supply.quarry, supply.total (Unexpected official response (403)); verified: reservoirs.michie; verified: reservoirs.little; verified: drought; verified: NOAA seven-day rainfall forecast; verified: streamflow.flat; verified: streamflow.little; verified: flat historical streamflow; verified: little historical streamflow; verified: little ten-year streamflow average (2016–2025); failed: flat ten-year streamflow average (fetch failed)",
+  "generatedAt": "2026-12-09T11:05:39.754Z",
+  "lastRefreshResult": "verified: reservoirs.michie; verified: reservoirs.little; verified: stage; verified: reservoir storage percentage; verified: supply; verified: drought; verified: NOAA seven-day rainfall forecast; verified: flat historical streamflow; verified: streamflow.flat; verified: streamflow.little; verified: little historical streamflow; verified: little ten-year streamflow average (2016–2025); failed: flat ten-year streamflow average (Request timed out after 15000 ms)",
   "rainfallForecast": {
     "sourceUrl": "https://www.wpc.ncep.noaa.gov/qpf/day1-7.shtml",
-    "issuedAt": "2026-12-08T10:06:16.000Z",
-    "startsAt": "2026-12-08T12:00:00.000Z",
-    "endsAt": "2026-12-15T12:00:00.000Z",
-    "verifiedAt": "2026-12-08T11:05:02.136Z",
-    "checkedAt": "2026-12-08T11:05:02.136Z",
+    "issuedAt": "2026-12-09T10:02:23.000Z",
+    "startsAt": "2026-12-09T12:00:00.000Z",
+    "endsAt": "2026-12-16T12:00:00.000Z",
+    "verifiedAt": "2026-12-09T11:05:39.754Z",
+    "checkedAt": "2026-12-09T11:05:39.754Z",
     "retrievalStatus": "verified",
     "status": "fresh",
     "imagePath": "data/rainfall-forecast.png",
@@ -302,50 +298,50 @@
         "name": "Roxboro",
         "longitude": -78.9828,
         "latitude": 36.3938,
-        "lowerInches": 1,
-        "upperInches": 1.25
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Rougemont",
         "longitude": -78.922,
         "latitude": 36.2196,
-        "lowerInches": 1,
-        "upperInches": 1.25
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Lake Michie",
         "longitude": -78.83,
         "latitude": 36.1508333333333,
-        "lowerInches": 0.75,
-        "upperInches": 1
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Little River Reservoir",
         "longitude": -78.8691666666667,
         "latitude": 36.115,
-        "lowerInches": 0.75,
-        "upperInches": 1
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Hillsborough",
         "longitude": -79.0997,
         "latitude": 36.0754,
-        "lowerInches": 0.75,
-        "upperInches": 1
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Butner",
         "longitude": -78.7567,
         "latitude": 36.1321,
-        "lowerInches": 1,
-        "upperInches": 1.25
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       },
       {
         "name": "Durham",
         "longitude": -78.8986,
         "latitude": 35.994,
-        "lowerInches": 1,
-        "upperInches": 1.25
+        "lowerInches": 1.5,
+        "upperInches": 1.75
       }
     ]
   },
@@ -358,7 +354,7 @@
       "units": "stage",
       "observedAt": "2026-06-15",
       "previousObservedAt": "2026-06-15",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
       "status": "fresh",
       "outcome": "checked unchanged",
@@ -367,12 +363,12 @@
     {
       "key": "reservoirStorage",
       "label": "City-reported reservoir storage",
-      "value": 34,
+      "value": 43,
       "previousValue": 34,
       "units": "%",
-      "observedAt": "2026-12-06",
-      "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "previousObservedAt": "2026-12-06",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
       "status": "fresh",
       "outcome": "updated",
@@ -381,32 +377,30 @@
     {
       "key": "supply.accessible",
       "label": "Accessible supply",
-      "value": 109,
+      "value": 138,
       "previousValue": 109,
       "units": "days",
-      "observedAt": "2026-12-03",
+      "observedAt": "2026-12-07",
       "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "status": "stale",
-      "outcome": "retained",
-      "retrievalMethod": "direct",
-      "reason": "The official source could not be refreshed: Unexpected official response (403)"
+      "status": "fresh",
+      "outcome": "updated",
+      "retrievalMethod": "official-page-text"
     },
     {
       "key": "supply.belowIntakes",
       "label": "Below-intake supply",
-      "value": 63,
+      "value": 64,
       "previousValue": 63,
       "units": "days",
-      "observedAt": "2026-12-03",
+      "observedAt": "2026-12-07",
       "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "status": "stale",
-      "outcome": "retained",
-      "retrievalMethod": "direct",
-      "reason": "The official source could not be refreshed: Unexpected official response (403)"
+      "status": "fresh",
+      "outcome": "updated",
+      "retrievalMethod": "official-page-text"
     },
     {
       "key": "supply.quarry",
@@ -414,39 +408,37 @@
       "value": 17,
       "previousValue": 17,
       "units": "days",
-      "observedAt": "2026-12-03",
+      "observedAt": "2026-12-07",
       "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "status": "stale",
-      "outcome": "retained",
-      "retrievalMethod": "direct",
-      "reason": "The official source could not be refreshed: Unexpected official response (403)"
+      "status": "fresh",
+      "outcome": "updated",
+      "retrievalMethod": "official-page-text"
     },
     {
       "key": "supply.total",
       "label": "Total supply",
-      "value": 189,
+      "value": 219,
       "previousValue": 189,
       "units": "days",
-      "observedAt": "2026-12-03",
+      "observedAt": "2026-12-07",
       "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-      "status": "stale",
-      "outcome": "retained",
-      "retrievalMethod": "direct",
-      "reason": "The official source could not be refreshed: Unexpected official response (403)"
+      "status": "fresh",
+      "outcome": "updated",
+      "retrievalMethod": "official-page-text"
     },
     {
       "key": "reservoirs.michie",
       "label": "Lake Michie elevation",
-      "value": 331.62,
-      "previousValue": 331.92,
+      "value": 335.82,
+      "previousValue": 331.62,
       "units": "ft msl",
-      "observedAt": "2026-12-06",
-      "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "previousObservedAt": "2026-12-06",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
       "status": "fresh",
       "outcome": "updated",
@@ -455,12 +447,12 @@
     {
       "key": "reservoirs.little",
       "label": "Little River Reservoir elevation",
-      "value": 333.77,
-      "previousValue": 333.85,
+      "value": 334.29,
+      "previousValue": 333.77,
       "units": "ft msl",
-      "observedAt": "2026-12-06",
-      "previousObservedAt": "2026-12-03",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-07",
+      "previousObservedAt": "2026-12-06",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
       "status": "fresh",
       "outcome": "updated",
@@ -474,7 +466,7 @@
       "units": "category",
       "observedAt": "2026-12-01T08:00:00-04:00",
       "previousObservedAt": "2026-12-01T08:00:00-04:00",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.ncdrought.org/",
       "status": "fresh",
       "outcome": "checked unchanged",
@@ -483,12 +475,12 @@
     {
       "key": "streamflow.flat",
       "label": "Flat River current flow",
-      "value": 240,
-      "previousValue": 7.96,
+      "value": 71.4,
+      "previousValue": 240,
       "units": "ft³/s",
-      "observedAt": "2026-12-08T05:45:00.000-05:00",
-      "previousObservedAt": "2026-12-07T04:45:00.000-05:00",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-09T05:45:00.000-05:00",
+      "previousObservedAt": "2026-12-08T05:45:00.000-05:00",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
       "status": "fresh",
       "outcome": "updated",
@@ -497,12 +489,12 @@
     {
       "key": "streamflow.little",
       "label": "Little River current flow",
-      "value": 64.6,
-      "previousValue": 38.5,
+      "value": 21.1,
+      "previousValue": 64.6,
       "units": "ft³/s",
-      "observedAt": "2026-12-08T05:15:00.000-05:00",
-      "previousObservedAt": "2026-12-07T05:15:00.000-05:00",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-09T05:15:00.000-05:00",
+      "previousObservedAt": "2026-12-08T05:15:00.000-05:00",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
       "status": "fresh",
       "outcome": "updated",
@@ -511,10 +503,10 @@
     {
       "key": "streamflowHistory.flat",
       "label": "Flat River daily-mean comparison",
-      "value": 341,
+      "value": 342,
       "units": "daily means",
-      "observedAt": "2026-12-07",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-08",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
       "status": "fresh",
       "outcome": "updated",
@@ -530,19 +522,19 @@
       "endYear": 2025,
       "observationCount": 3651,
       "provisionalCount": 0,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
       "status": "stale",
       "outcome": "retained",
-      "reason": "The ten-year USGS average could not be refreshed: fetch failed"
+      "reason": "The ten-year USGS average could not be refreshed: Request timed out after 15000 ms"
     },
     {
       "key": "streamflowHistory.little",
       "label": "Little River daily-mean comparison",
-      "value": 341,
+      "value": 342,
       "units": "daily means",
-      "observedAt": "2026-12-07",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-08",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
       "status": "fresh",
       "outcome": "updated",
@@ -558,7 +550,7 @@
       "endYear": 2025,
       "observationCount": 3651,
       "provisionalCount": 0,
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
       "status": "fresh",
       "outcome": "updated"
@@ -571,60 +563,60 @@
           "name": "Roxboro",
           "longitude": -78.9828,
           "latitude": 36.3938,
-          "lowerInches": 1,
-          "upperInches": 1.25
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Rougemont",
           "longitude": -78.922,
           "latitude": 36.2196,
-          "lowerInches": 1,
-          "upperInches": 1.25
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Lake Michie",
           "longitude": -78.83,
           "latitude": 36.1508333333333,
-          "lowerInches": 0.75,
-          "upperInches": 1
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Little River Reservoir",
           "longitude": -78.8691666666667,
           "latitude": 36.115,
-          "lowerInches": 0.75,
-          "upperInches": 1
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Hillsborough",
           "longitude": -79.0997,
           "latitude": 36.0754,
-          "lowerInches": 0.75,
-          "upperInches": 1
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Butner",
           "longitude": -78.7567,
           "latitude": 36.1321,
-          "lowerInches": 1,
-          "upperInches": 1.25
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         },
         {
           "name": "Durham",
           "longitude": -78.8986,
           "latitude": 35.994,
-          "lowerInches": 1,
-          "upperInches": 1.25
+          "lowerInches": 1.5,
+          "upperInches": 1.75
         }
       ],
       "units": "inches",
-      "observedAt": "2026-12-08T10:06:16.000Z",
-      "checkedAt": "2026-12-08T11:05:02.136Z",
+      "observedAt": "2026-12-09T10:02:23.000Z",
+      "checkedAt": "2026-12-09T11:05:39.754Z",
       "sourceUrl": "https://www.wpc.ncep.noaa.gov/qpf/day1-7.shtml",
       "status": "fresh",
       "outcome": "updated",
-      "startsAt": "2026-12-08T12:00:00.000Z",
-      "endsAt": "2026-12-15T12:00:00.000Z"
+      "startsAt": "2026-12-09T12:00:00.000Z",
+      "endsAt": "2026-12-16T12:00:00.000Z"
     }
   ]
 }
