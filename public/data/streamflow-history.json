@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "updatedAt": "2026-12-10T11:02:01.061Z",
+  "updatedAt": "2026-12-11T11:04:46.548Z",
   "stations": {
     "flat": {
       "site": "02085500",
@@ -9,7 +9,7 @@
       "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
       "historicalPeriod": "1926–2026",
-      "verifiedAt": "2026-12-10T11:02:01.061Z",
+      "verifiedAt": "2026-12-11T11:04:46.548Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -1190,882 +1190,882 @@
         {
           "date": "2026-07-16",
           "currentYear": 0.97,
-          "historicalMean": 122,
-          "historicalSampleYears": 100
+          "historicalMean": 121,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-17",
           "currentYear": 0.71,
-          "historicalMean": 102,
-          "historicalSampleYears": 100
+          "historicalMean": 101,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-18",
           "currentYear": 0.57,
-          "historicalMean": 75,
-          "historicalSampleYears": 100
+          "historicalMean": 74,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-19",
           "currentYear": 0.73,
-          "historicalMean": 60,
-          "historicalSampleYears": 100
+          "historicalMean": 59,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-20",
           "currentYear": 1.27,
           "historicalMean": 48,
-          "historicalSampleYears": 100
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-21",
           "currentYear": 80.9,
-          "historicalMean": 53,
-          "historicalSampleYears": 100
+          "historicalMean": 54,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-22",
           "currentYear": 11.8,
           "historicalMean": 47,
-          "historicalSampleYears": 100
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-23",
           "currentYear": 270,
-          "historicalMean": 48,
-          "historicalSampleYears": 100
+          "historicalMean": 51,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-24",
           "currentYear": 109,
           "historicalMean": 88,
-          "historicalSampleYears": 100
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-25",
           "currentYear": 35.5,
-          "historicalMean": 76,
-          "historicalSampleYears": 100
+          "historicalMean": 75,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-26",
           "currentYear": 23,
-          "historicalMean": 137,
-          "historicalSampleYears": 100
+          "historicalMean": 135,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-27",
           "currentYear": 16.4,
-          "historicalMean": 66,
-          "historicalSampleYears": 100
+          "historicalMean": 65,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-28",
           "currentYear": 10.9,
-          "historicalMean": 92,
-          "historicalSampleYears": 100
+          "historicalMean": 91,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-29",
           "currentYear": 126,
-          "historicalMean": 69,
-          "historicalSampleYears": 100
+          "historicalMean": 70,
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-30",
           "currentYear": 50.2,
           "historicalMean": 53,
-          "historicalSampleYears": 100
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-07-31",
           "currentYear": 20.5,
           "historicalMean": 53,
-          "historicalSampleYears": 100
+          "historicalSampleYears": 101
         },
         {
           "date": "2026-08-01",
           "currentYear": 11.2,
           "historicalMean": 61,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-02",
           "currentYear": 9.9,
           "historicalMean": 60,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-03",
           "currentYear": 11.6,
-          "historicalMean": 80,
-          "historicalSampleYears": 101
+          "historicalMean": 79,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-04",
           "currentYear": 21.7,
           "historicalMean": 61,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-05",
           "currentYear": 42,
           "historicalMean": 53,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-06",
           "currentYear": 19.1,
           "historicalMean": 61,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-07",
           "currentYear": 11.2,
-          "historicalMean": 70,
-          "historicalSampleYears": 101
+          "historicalMean": 69,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-08",
           "currentYear": 7.34,
           "historicalMean": 77,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-09",
           "currentYear": 5.31,
           "historicalMean": 80,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-10",
           "currentYear": 4.3,
-          "historicalMean": 69,
-          "historicalSampleYears": 101
+          "historicalMean": 68,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-11",
           "currentYear": 3.47,
-          "historicalMean": 68,
-          "historicalSampleYears": 101
+          "historicalMean": 67,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-12",
           "currentYear": 2.51,
           "historicalMean": 81,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-13",
           "currentYear": 2.05,
           "historicalMean": 45,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-14",
           "currentYear": 1.89,
-          "historicalMean": 87,
-          "historicalSampleYears": 101
+          "historicalMean": 86,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-15",
           "currentYear": 1.73,
-          "historicalMean": 66,
-          "historicalSampleYears": 101
+          "historicalMean": 65,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-16",
           "currentYear": 1.91,
-          "historicalMean": 59,
-          "historicalSampleYears": 101
+          "historicalMean": 58,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-17",
           "currentYear": 2.05,
-          "historicalMean": 97,
-          "historicalSampleYears": 101
+          "historicalMean": 96,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-18",
           "currentYear": 1.8,
-          "historicalMean": 179,
-          "historicalSampleYears": 101
+          "historicalMean": 177,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-19",
           "currentYear": 1.59,
-          "historicalMean": 84,
-          "historicalSampleYears": 101
+          "historicalMean": 83,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-20",
           "currentYear": 1.48,
           "historicalMean": 62,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-21",
           "currentYear": 2.95,
-          "historicalMean": 56,
-          "historicalSampleYears": 101
+          "historicalMean": 55,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-22",
           "currentYear": 4.18,
-          "historicalMean": 43,
-          "historicalSampleYears": 101
+          "historicalMean": 42,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-23",
           "currentYear": 11.7,
-          "historicalMean": 53,
-          "historicalSampleYears": 101
+          "historicalMean": 52,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-24",
           "currentYear": 10.3,
           "historicalMean": 49,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-25",
           "currentYear": 7.91,
           "historicalMean": 80,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-26",
           "currentYear": 6.06,
           "historicalMean": 52,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-27",
           "currentYear": 4.22,
-          "historicalMean": 36,
-          "historicalSampleYears": 101
+          "historicalMean": 35,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-28",
           "currentYear": 3.08,
-          "historicalMean": 88,
-          "historicalSampleYears": 101
+          "historicalMean": 87,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-29",
           "currentYear": 2.51,
           "historicalMean": 53,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-30",
           "currentYear": 2.13,
-          "historicalMean": 52,
-          "historicalSampleYears": 101
+          "historicalMean": 51,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-08-31",
           "currentYear": 1.75,
-          "historicalMean": 71,
-          "historicalSampleYears": 101
+          "historicalMean": 70,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-01",
           "currentYear": 1.44,
-          "historicalMean": 100,
-          "historicalSampleYears": 101
+          "historicalMean": 99,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-02",
           "currentYear": 1.41,
-          "historicalMean": 37,
-          "historicalSampleYears": 101
+          "historicalMean": 36,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-03",
           "currentYear": 1.3,
-          "historicalMean": 35,
-          "historicalSampleYears": 101
+          "historicalMean": 34,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-04",
           "currentYear": 1.2,
-          "historicalMean": 46,
-          "historicalSampleYears": 101
+          "historicalMean": 45,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-05",
           "currentYear": 1.72,
-          "historicalMean": 53,
-          "historicalSampleYears": 101
+          "historicalMean": 52,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-06",
           "currentYear": 4.9,
-          "historicalMean": 401,
-          "historicalSampleYears": 101
+          "historicalMean": 397,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-07",
           "currentYear": 4.53,
-          "historicalMean": 220,
-          "historicalSampleYears": 101
+          "historicalMean": 218,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-08",
           "currentYear": 3.01,
-          "historicalMean": 97,
-          "historicalSampleYears": 101
+          "historicalMean": 96,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-09",
           "currentYear": 2.2,
-          "historicalMean": 39,
-          "historicalSampleYears": 101
+          "historicalMean": 38,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-10",
           "currentYear": 1.77,
-          "historicalMean": 31,
-          "historicalSampleYears": 101
+          "historicalMean": 30,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-11",
           "currentYear": 1.36,
           "historicalMean": 30,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-12",
           "currentYear": 1.07,
           "historicalMean": 57,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-13",
           "currentYear": 194,
-          "historicalMean": 51,
-          "historicalSampleYears": 101
+          "historicalMean": 52,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-14",
           "currentYear": 85.4,
-          "historicalMean": 30,
-          "historicalSampleYears": 101
+          "historicalMean": 31,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-15",
           "currentYear": 25.1,
           "historicalMean": 31,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-16",
           "currentYear": 11.5,
-          "historicalMean": 133,
-          "historicalSampleYears": 101
+          "historicalMean": 132,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-17",
           "currentYear": 6.52,
-          "historicalMean": 180,
-          "historicalSampleYears": 101
+          "historicalMean": 179,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-18",
           "currentYear": 4.38,
-          "historicalMean": 160,
-          "historicalSampleYears": 101
+          "historicalMean": 158,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-19",
           "currentYear": 2.93,
-          "historicalMean": 148,
-          "historicalSampleYears": 101
+          "historicalMean": 147,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-20",
           "currentYear": 2.2,
-          "historicalMean": 59,
-          "historicalSampleYears": 101
+          "historicalMean": 58,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-21",
           "currentYear": 3.43,
-          "historicalMean": 43,
-          "historicalSampleYears": 101
+          "historicalMean": 42,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-22",
           "currentYear": 37.9,
           "historicalMean": 43,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-23",
           "currentYear": 22.8,
           "historicalMean": 51,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-24",
           "currentYear": 29.4,
           "historicalMean": 38,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-25",
           "currentYear": 20.2,
           "historicalMean": 90,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-26",
           "currentYear": 11,
           "historicalMean": 45,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-27",
           "currentYear": 6.62,
-          "historicalMean": 65,
-          "historicalSampleYears": 101
+          "historicalMean": 64,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-28",
           "currentYear": 4.32,
-          "historicalMean": 74,
-          "historicalSampleYears": 101
+          "historicalMean": 73,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-29",
           "currentYear": 2.99,
-          "historicalMean": 99,
-          "historicalSampleYears": 101
+          "historicalMean": 98,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-09-30",
           "currentYear": 2.11,
-          "historicalMean": 124,
-          "historicalSampleYears": 101
+          "historicalMean": 122,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-01",
           "currentYear": 1.82,
-          "historicalMean": 136,
-          "historicalSampleYears": 101
+          "historicalMean": 134,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-02",
           "currentYear": 1.59,
-          "historicalMean": 154,
-          "historicalSampleYears": 101
+          "historicalMean": 153,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-03",
           "currentYear": 1.43,
           "historicalMean": 61,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-04",
           "currentYear": 1.59,
-          "historicalMean": 50,
-          "historicalSampleYears": 101
+          "historicalMean": 49,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-05",
           "currentYear": 1.46,
-          "historicalMean": 104,
-          "historicalSampleYears": 101
+          "historicalMean": 103,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-06",
           "currentYear": 1.24,
-          "historicalMean": 72,
-          "historicalSampleYears": 101
+          "historicalMean": 71,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-07",
           "currentYear": 1.06,
           "historicalMean": 40,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-08",
           "currentYear": 0.9,
-          "historicalMean": 77,
-          "historicalSampleYears": 101
+          "historicalMean": 76,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-09",
           "currentYear": 0.86,
-          "historicalMean": 92,
-          "historicalSampleYears": 101
+          "historicalMean": 91,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-10",
           "currentYear": 0.76,
-          "historicalMean": 69,
-          "historicalSampleYears": 101
+          "historicalMean": 68,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-11",
           "currentYear": 1.13,
-          "historicalMean": 123,
-          "historicalSampleYears": 101
+          "historicalMean": 122,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-12",
           "currentYear": 1.27,
-          "historicalMean": 74,
-          "historicalSampleYears": 101
+          "historicalMean": 73,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-13",
           "currentYear": 0.76,
           "historicalMean": 38,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-14",
           "currentYear": 0.52,
           "historicalMean": 46,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-15",
           "currentYear": 0.4,
-          "historicalMean": 73,
-          "historicalSampleYears": 101
+          "historicalMean": 72,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-16",
           "currentYear": 0.38,
           "historicalMean": 47,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-17",
           "currentYear": 0.67,
           "historicalMean": 46,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-18",
           "currentYear": 0.63,
           "historicalMean": 40,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-19",
           "currentYear": 0.4,
           "historicalMean": 29,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-20",
           "currentYear": 0.31,
-          "historicalMean": 47,
-          "historicalSampleYears": 101
+          "historicalMean": 46,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-21",
           "currentYear": 0.56,
           "historicalMean": 64,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-22",
           "currentYear": 0.82,
           "historicalMean": 33,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-23",
           "currentYear": 0.55,
           "historicalMean": 67,
-          "historicalSampleYears": 101
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-24",
           "currentYear": 0.48,
-          "historicalMean": 44,
-          "historicalSampleYears": 101
+          "historicalMean": 43,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-25",
           "currentYear": 0.34,
-          "historicalMean": 100,
-          "historicalSampleYears": 101
+          "historicalMean": 99,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-26",
           "currentYear": 0.32,
-          "historicalMean": 51,
-          "historicalSampleYears": 101
+          "historicalMean": 50,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-27",
           "currentYear": 0.51,
-          "historicalMean": 61,
-          "historicalSampleYears": 101
+          "historicalMean": 60,
+          "historicalSampleYears": 102
         },
         {
           "date": "2026-10-28",
-          "currentYear": 0.45,
+          "currentYear": 0.54,
           "historicalMean": 56,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-10-29",
-          "currentYear": 0.38,
+          "currentYear": 0.51,
           "historicalMean": 45,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-10-30",
-          "currentYear": 0.35,
+          "currentYear": 0.47,
           "historicalMean": 45,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-10-31",
-          "currentYear": 0.35,
+          "currentYear": 0.47,
           "historicalMean": 45,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-01",
-          "currentYear": 0.35,
+          "currentYear": 0.47,
           "historicalMean": 59,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-02",
-          "currentYear": 0.35,
+          "currentYear": 0.47,
           "historicalMean": 51,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-03",
-          "currentYear": 0.35,
+          "currentYear": 0.47,
           "historicalMean": 61,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-04",
-          "currentYear": 0.34,
+          "currentYear": 0.46,
           "historicalMean": 75,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-05",
-          "currentYear": 0.72,
+          "currentYear": 0.92,
           "historicalMean": 67,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-06",
-          "currentYear": 1.4,
+          "currentYear": 1.69,
           "historicalMean": 50,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-07",
-          "currentYear": 1.7,
+          "currentYear": 2.03,
           "historicalMean": 80,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-08",
-          "currentYear": 2.1,
+          "currentYear": 2.49,
           "historicalMean": 74,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-09",
-          "currentYear": 2.56,
+          "currentYear": 3,
           "historicalMean": 56,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-10",
-          "currentYear": 2.79,
+          "currentYear": 3.26,
           "historicalMean": 92,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-11",
-          "currentYear": 3.03,
+          "currentYear": 3.53,
           "historicalMean": 96,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-12",
-          "currentYear": 3.03,
+          "currentYear": 3.53,
           "historicalMean": 153,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-13",
-          "currentYear": 2.94,
+          "currentYear": 3.43,
           "historicalMean": 218,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-14",
-          "currentYear": 3.05,
+          "currentYear": 3.55,
           "historicalMean": 94,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-15",
-          "currentYear": 3.08,
+          "currentYear": 3.58,
           "historicalMean": 96,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-16",
-          "currentYear": 2.9,
+          "currentYear": 3.38,
           "historicalMean": 70,
           "historicalSampleYears": 100
         },
         {
           "date": "2026-11-17",
-          "currentYear": 3.05,
+          "currentYear": 3.55,
           "historicalMean": 75,
           "historicalSampleYears": 100
         },
         {
           "date": "2026-11-18",
-          "currentYear": 3.11,
+          "currentYear": 3.62,
           "historicalMean": 66,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-19",
-          "currentYear": 3.11,
+          "currentYear": 3.62,
           "historicalMean": 82,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-20",
-          "currentYear": 3.18,
+          "currentYear": 3.7,
           "historicalMean": 167,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-21",
-          "currentYear": 3.13,
+          "currentYear": 3.64,
           "historicalMean": 106,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-22",
-          "currentYear": 4.16,
+          "currentYear": 4.78,
           "historicalMean": 151,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-23",
-          "currentYear": 5.02,
+          "currentYear": 5.73,
           "historicalMean": 99,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-24",
-          "currentYear": 5.17,
+          "currentYear": 5.89,
           "historicalMean": 126,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-25",
-          "currentYear": 5.86,
+          "currentYear": 6.64,
           "historicalMean": 122,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-26",
-          "currentYear": 318,
+          "currentYear": 322,
           "historicalMean": 123,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-27",
-          "currentYear": 187,
+          "currentYear": 194,
           "historicalMean": 94,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-28",
-          "currentYear": 47.3,
+          "currentYear": 50.7,
           "historicalMean": 131,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-29",
-          "currentYear": 24.2,
+          "currentYear": 26.3,
           "historicalMean": 145,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-11-30",
-          "currentYear": 16.1,
+          "currentYear": 17.7,
           "historicalMean": 134,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-01",
-          "currentYear": 12.9,
+          "currentYear": 14.2,
           "historicalMean": 142,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-02",
-          "currentYear": 11.9,
+          "currentYear": 13.2,
           "historicalMean": 94,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-03",
-          "currentYear": 10,
+          "currentYear": 11.2,
           "historicalMean": 124,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-04",
-          "currentYear": 7.43,
+          "currentYear": 8.36,
           "historicalMean": 101,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-05",
-          "currentYear": 6.6,
+          "currentYear": 7.45,
           "historicalMean": 115,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-06",
-          "currentYear": 5.23,
+          "currentYear": 5.95,
           "historicalMean": 130,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-07",
-          "currentYear": 810,
+          "currentYear": 812,
           "historicalMean": 84,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-08",
-          "currentYear": 181,
+          "currentYear": 188,
           "historicalMean": 110,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-09",
-          "currentYear": 63.1,
+          "currentYear": 67.3,
           "historicalMean": 109,
           "historicalSampleYears": 101
         },
@@ -2211,8 +2211,8 @@
         "units": "ft³/s",
         "status": "fresh",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
-        "verifiedAt": "2026-12-10T11:02:01.061Z",
-        "checkedAt": "2026-12-10T11:02:01.061Z",
+        "verifiedAt": "2026-12-11T11:04:46.548Z",
+        "checkedAt": "2026-12-11T11:04:46.548Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -4780,7 +4780,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-10T11:02:01.061Z"
+      "checkedAt": "2026-12-11T11:04:46.548Z"
     },
     "little": {
       "site": "0208521324",
@@ -4788,7 +4788,7 @@
       "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
       "historicalPeriod": "1988–2026",
-      "verifiedAt": "2026-12-10T11:02:01.061Z",
+      "verifiedAt": "2026-12-11T11:04:46.548Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -6850,7 +6850,7 @@
         },
         {
           "date": "2026-12-10",
-          "currentYear": null,
+          "currentYear": 9.79,
           "historicalMean": 100,
           "historicalSampleYears": 39
         },
@@ -6990,8 +6990,8 @@
         "units": "ft³/s",
         "status": "fresh",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
-        "verifiedAt": "2026-12-10T11:02:01.061Z",
-        "checkedAt": "2026-12-10T11:02:01.061Z",
+        "verifiedAt": "2026-12-11T11:04:46.548Z",
+        "checkedAt": "2026-12-11T11:04:46.548Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -9559,7 +9559,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-10T11:02:01.061Z"
+      "checkedAt": "2026-12-11T11:04:46.548Z"
     }
   }
 }
