@@ -10799,7 +10799,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.45,
+          "flat": 0.54,
           "little": 0.25
         }
       },
@@ -10867,7 +10867,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.38,
+          "flat": 0.51,
           "little": 0.22
         }
       },
@@ -10904,7 +10904,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.35,
+          "flat": 0.47,
           "little": 0.22
         }
       },
@@ -10941,7 +10941,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.35,
+          "flat": 0.47,
           "little": 0.21
         }
       },
@@ -10978,7 +10978,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.35,
+          "flat": 0.47,
           "little": 0.2
         }
       },
@@ -11041,7 +11041,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.35,
+          "flat": 0.47,
           "little": 0.17
         }
       },
@@ -11078,7 +11078,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.35,
+          "flat": 0.47,
           "little": 0.2
         }
       },
@@ -11115,7 +11115,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.34,
+          "flat": 0.46,
           "little": 0.19
         }
       },
@@ -11152,7 +11152,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 0.72,
+          "flat": 0.92,
           "little": 0.18
         }
       },
@@ -11201,7 +11201,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 1.4,
+          "flat": 1.69,
           "little": 0.17
         }
       },
@@ -11238,7 +11238,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 1.7,
+          "flat": 2.03,
           "little": 0.17
         }
       },
@@ -11275,7 +11275,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 2.1,
+          "flat": 2.49,
           "little": 0.14
         }
       },
@@ -11343,7 +11343,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 2.56,
+          "flat": 3,
           "little": 0.12
         }
       },
@@ -11415,7 +11415,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 2.79,
+          "flat": 3.26,
           "little": 0.13
         }
       },
@@ -11452,7 +11452,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.03,
+          "flat": 3.53,
           "little": 0.13
         }
       },
@@ -11501,7 +11501,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.03,
+          "flat": 3.53,
           "little": 0.14
         }
       },
@@ -11569,7 +11569,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 2.94,
+          "flat": 3.43,
           "little": 0.16
         }
       },
@@ -11606,7 +11606,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.05,
+          "flat": 3.55,
           "little": 0.17
         }
       },
@@ -11643,7 +11643,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.08,
+          "flat": 3.58,
           "little": 0.17
         }
       },
@@ -11711,7 +11711,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 2.9,
+          "flat": 3.38,
           "little": 0.19
         }
       },
@@ -11748,7 +11748,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.05,
+          "flat": 3.55,
           "little": 0.2
         }
       },
@@ -11816,7 +11816,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.11,
+          "flat": 3.62,
           "little": 0.18
         }
       },
@@ -11853,7 +11853,7 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 3.11,
+          "flat": 3.62,
           "little": 0.17
         }
       },
@@ -11921,7 +11921,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 3.18,
+          "flat": 3.7,
           "little": 0.16
         }
       },
@@ -11958,7 +11958,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 3.13,
+          "flat": 3.64,
           "little": 0.15
         }
       },
@@ -11995,7 +11995,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 4.16,
+          "flat": 4.78,
           "little": 0.26
         }
       },
@@ -12069,7 +12069,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 5.02,
+          "flat": 5.73,
           "little": 0.39
         }
       },
@@ -12106,7 +12106,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 5.17,
+          "flat": 5.89,
           "little": 0.33
         }
       },
@@ -12174,7 +12174,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 5.86,
+          "flat": 6.64,
           "little": 0.44
         }
       },
@@ -12211,7 +12211,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 318,
+          "flat": 322,
           "little": 54.9
         }
       },
@@ -12248,7 +12248,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 187,
+          "flat": 194,
           "little": 63.1
         }
       },
@@ -12286,7 +12286,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 47.3,
+          "flat": 50.7,
           "little": 20
         }
       },
@@ -12324,7 +12324,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 24.2,
+          "flat": 26.3,
           "little": 8.9
         }
       },
@@ -12362,7 +12362,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 16.1,
+          "flat": 17.7,
           "little": 6.34
         }
       },
@@ -12430,7 +12430,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 12.9,
+          "flat": 14.2,
           "little": 5.36
         }
       },
@@ -12498,7 +12498,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 11.9,
+          "flat": 13.2,
           "little": 3.83
         }
       },
@@ -12570,7 +12570,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 10,
+          "flat": 11.2,
           "little": 3.27
         }
       },
@@ -12638,7 +12638,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 7.43,
+          "flat": 8.36,
           "little": 2.84
         }
       },
@@ -12675,7 +12675,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 6.6,
+          "flat": 7.45,
           "little": 2.54
         }
       },
@@ -12712,7 +12712,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 5.23,
+          "flat": 5.95,
           "little": 2.37
         }
       },
@@ -12761,7 +12761,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 810,
+          "flat": 812,
           "little": 57.1
         }
       },
@@ -12829,7 +12829,7 @@
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 181,
+          "flat": 188,
           "little": 48.8
         }
       },
@@ -12886,35 +12886,66 @@
       "values": {
         "stage": 2,
         "supply": {
-          "accessible": null,
-          "belowIntakes": null,
-          "quarry": null,
-          "total": null
+          "accessible": 149,
+          "belowIntakes": 64,
+          "quarry": 17,
+          "total": 230
         },
         "reservoirs": {
-          "michie": null,
-          "little": null
+          "michie": 336.96,
+          "little": 334.78
         },
         "drought": "D3 · Extreme Drought",
         "streamflow": {
-          "flat": 63.1,
+          "flat": 67.3,
           "little": 17.4
         }
       },
       "retainedFields": [],
       "quarantinedFields": [],
-      "unavailableFields": [
-        "supply.accessible",
-        "supply.belowIntakes",
-        "supply.quarry",
-        "supply.total",
-        "reservoirs.michie",
-        "reservoirs.little"
-      ],
+      "unavailableFields": [],
       "measurementKinds": {
         "streamflow": "USGS daily mean",
-        "supply": "unavailable",
-        "reservoirs": "unavailable"
+        "supply": "exact City reading",
+        "reservoirs": "exact City reading"
+      },
+      "observations": {
+        "supply.accessible": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:6cbd5ece4ee5ab2431bd32bb2647fba790198287062d3dfb379b78ff713764d3 retrieved 2026-12-11T11:04:21.982Z"
+        },
+        "supply.belowIntakes": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:6cbd5ece4ee5ab2431bd32bb2647fba790198287062d3dfb379b78ff713764d3 retrieved 2026-12-11T11:04:21.982Z"
+        },
+        "supply.quarry": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:6cbd5ece4ee5ab2431bd32bb2647fba790198287062d3dfb379b78ff713764d3 retrieved 2026-12-11T11:04:21.982Z"
+        },
+        "supply.total": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:6cbd5ece4ee5ab2431bd32bb2647fba790198287062d3dfb379b78ff713764d3 retrieved 2026-12-11T11:04:21.982Z"
+        },
+        "reservoirs.michie": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
+          "evidence": "official-page-text sha256:ea3406a5a866839a313f4b680ca5b78a7a39e2a454b157885889b1aa1622da64 retrieved 2026-12-11T11:04:21.982Z"
+        },
+        "reservoirs.little": {
+          "observedAt": "2026-12-09",
+          "verifiedAt": "2026-12-11T11:04:46.548Z",
+          "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
+          "evidence": "official-page-text sha256:ea3406a5a866839a313f4b680ca5b78a7a39e2a454b157885889b1aa1622da64 retrieved 2026-12-11T11:04:21.982Z"
+        }
       }
     },
     {
@@ -12933,6 +12964,44 @@
           "little": null
         },
         "drought": "D3 · Extreme Drought",
+        "streamflow": {
+          "flat": null,
+          "little": 9.79
+        }
+      },
+      "retainedFields": [],
+      "quarantinedFields": [],
+      "unavailableFields": [
+        "streamflow.flat",
+        "supply.accessible",
+        "supply.belowIntakes",
+        "supply.quarry",
+        "supply.total",
+        "reservoirs.michie",
+        "reservoirs.little"
+      ],
+      "measurementKinds": {
+        "streamflow": "USGS daily mean",
+        "supply": "unavailable",
+        "reservoirs": "unavailable"
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "capturedAt": "2026-12-11T11:04:46.548Z",
+      "values": {
+        "stage": 2,
+        "supply": {
+          "accessible": null,
+          "belowIntakes": null,
+          "quarry": null,
+          "total": null
+        },
+        "reservoirs": {
+          "michie": null,
+          "little": null
+        },
+        "drought": "D2 · Severe Drought",
         "streamflow": {
           "flat": null,
           "little": null
@@ -12959,7 +13028,7 @@
   ],
   "coverage": {
     "startsOn": "2026-03-01",
-    "through": "2026-12-10",
+    "through": "2026-12-11",
     "note": "Permanent daily archive. USGS daily means and weekly USDM county categories fill the historical record. City supply and reservoir values appear only on their official observation dates; unavailable dates remain null and are not forward-filled.",
     "sources": [
       {
@@ -13224,6 +13293,16 @@
         "retrievedAt": "2026-12-10T11:01:36Z",
         "sha256": "492c3d5c7e375f067f00ed24fa614d06ce5038530c3f588a51bdea5c54314169"
       }
+    },
+    {
+      "value": 46,
+      "observedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11T11:04:46.548Z",
+      "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
+      "sourceEvidence": {
+        "retrievedAt": "2026-12-11T11:04:21.982Z",
+        "sha256": "c3b358ce4042f4b38acb31d007afbc4764ef4ffc635b1b3d04a31407f108c7d3"
+      }
     }
   ],
   "droughtObservations": [
@@ -13386,6 +13465,10 @@
     {
       "date": "2026-12-01",
       "category": "D3"
+    },
+    {
+      "date": "2026-12-08",
+      "category": "D2"
     }
   ]
 }
