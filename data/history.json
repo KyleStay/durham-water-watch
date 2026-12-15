@@ -13096,6 +13096,74 @@
       "values": {
         "stage": 2,
         "supply": {
+          "accessible": 156,
+          "belowIntakes": 65,
+          "quarry": 16,
+          "total": 237
+        },
+        "reservoirs": {
+          "michie": 337.57,
+          "little": 334.62
+        },
+        "drought": "D2 · Severe Drought",
+        "streamflow": {
+          "flat": 23.1,
+          "little": 4.52
+        }
+      },
+      "retainedFields": [],
+      "quarantinedFields": [],
+      "unavailableFields": [],
+      "measurementKinds": {
+        "streamflow": "USGS daily mean",
+        "supply": "exact City reading",
+        "reservoirs": "exact City reading"
+      },
+      "observations": {
+        "supply.accessible": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:f9b9f51ba4e747dd5b61b8217939cdebad4d4d6c5052861756538b5d88c95a5e retrieved 2026-12-15T10:58:02Z"
+        },
+        "supply.belowIntakes": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:f9b9f51ba4e747dd5b61b8217939cdebad4d4d6c5052861756538b5d88c95a5e retrieved 2026-12-15T10:58:02Z"
+        },
+        "supply.quarry": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:f9b9f51ba4e747dd5b61b8217939cdebad4d4d6c5052861756538b5d88c95a5e retrieved 2026-12-15T10:58:02Z"
+        },
+        "supply.total": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
+          "evidence": "official-page-text sha256:f9b9f51ba4e747dd5b61b8217939cdebad4d4d6c5052861756538b5d88c95a5e retrieved 2026-12-15T10:58:02Z"
+        },
+        "reservoirs.michie": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
+          "evidence": "official-page-text sha256:f889632b6fdee748f20449a8abac9f78ff3f88ea7fcfe3624b7cff6f9cd7e19a retrieved 2026-12-15T10:58:02Z"
+        },
+        "reservoirs.little": {
+          "observedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15T10:58:16.016Z",
+          "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
+          "evidence": "official-page-text sha256:f889632b6fdee748f20449a8abac9f78ff3f88ea7fcfe3624b7cff6f9cd7e19a retrieved 2026-12-15T10:58:02Z"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "capturedAt": "2026-12-14T10:56:57.265Z",
+      "values": {
+        "stage": 2,
+        "supply": {
           "accessible": null,
           "belowIntakes": null,
           "quarry": null,
@@ -13107,8 +13175,8 @@
         },
         "drought": "D2 · Severe Drought",
         "streamflow": {
-          "flat": 23.1,
-          "little": 4.52
+          "flat": 32.5,
+          "little": 13.4
         }
       },
       "retainedFields": [],
@@ -13128,8 +13196,8 @@
       }
     },
     {
-      "date": "2026-12-14",
-      "capturedAt": "2026-12-14T10:56:57.265Z",
+      "date": "2026-12-15",
+      "capturedAt": "2026-12-15T10:58:16.016Z",
       "values": {
         "stage": 2,
         "supply": {
@@ -13169,7 +13237,7 @@
   ],
   "coverage": {
     "startsOn": "2026-03-01",
-    "through": "2026-12-14",
+    "through": "2026-12-15",
     "note": "Permanent daily archive. USGS daily means and weekly USDM county categories fill the historical record. City supply and reservoir values appear only on their official observation dates; unavailable dates remain null and are not forward-filled.",
     "sources": [
       {
@@ -13453,6 +13521,16 @@
       "sourceEvidence": {
         "retrievedAt": "2026-12-14T10:56:33Z",
         "sha256": "405595f982b439009b887b4a7d279f73bb923e979df8a7d6485abb0b66faa1b0"
+      }
+    },
+    {
+      "value": 47,
+      "observedAt": "2026-12-13",
+      "verifiedAt": "2026-12-15T10:58:16.016Z",
+      "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
+      "sourceEvidence": {
+        "retrievedAt": "2026-12-15T10:58:02Z",
+        "sha256": "808d980572c6a07d134b3991a139502271660dfd8cdabc8758f578a1f80c8f7a"
       }
     }
   ],
