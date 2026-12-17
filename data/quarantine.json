@@ -1,28 +1,6 @@
 [
   {
     "metrics": [
-      "reservoirs.michie",
-      "reservoirs.little"
-    ],
-    "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-    "reason": "Unexpected official response (403)",
-    "receivedAt": "2026-10-11T10:01:05.125Z",
-    "disposition": "rejected; last-known-good value preserved"
-  },
-  {
-    "metrics": [
-      "supply.accessible",
-      "supply.belowIntakes",
-      "supply.quarry",
-      "supply.total"
-    ],
-    "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-    "reason": "Unexpected official response (403)",
-    "receivedAt": "2026-10-11T10:01:05.125Z",
-    "disposition": "rejected; last-known-good value preserved"
-  },
-  {
-    "metrics": [
       "supply.accessible",
       "supply.belowIntakes",
       "supply.quarry",
@@ -964,6 +942,24 @@
     "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
     "reason": "Request timed out after 15000 ms",
     "receivedAt": "2026-12-16T11:03:51.977Z",
+    "disposition": "rejected; last-known-good ten-year average preserved"
+  },
+  {
+    "metrics": [
+      "streamflowHistory.flat"
+    ],
+    "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
+    "reason": "The USGS year comparison could not be refreshed: fetch failed",
+    "receivedAt": "2026-12-17T11:04:23.945Z",
+    "disposition": "rejected; last-known-good year comparison preserved"
+  },
+  {
+    "metrics": [
+      "streamflowHistory.flat.tenYearAverage"
+    ],
+    "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
+    "reason": "Request timed out after 15000 ms",
+    "receivedAt": "2026-12-17T11:04:23.945Z",
     "disposition": "rejected; last-known-good ten-year average preserved"
   }
 ]
