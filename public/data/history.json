@@ -13394,39 +13394,39 @@
       "observations": {
         "supply.accessible": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-20T10:58:43Z"
         },
         "supply.belowIntakes": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-20T10:58:43Z"
         },
         "supply.quarry": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-20T10:58:43Z"
         },
         "supply.total": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:7a138eb974740862b68571bf1bfcd88412fe8587716cf7b539e59f257edfef92 retrieved 2026-12-20T10:58:43Z"
         },
         "reservoirs.michie": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-          "evidence": "official-page-text sha256:d27bb636af50868cb41ed7aa041d09b96efa4705ca27848111aaaa04c720f2cf retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:71c78ed38631500daf65e80897e18843a547f5d079d885daf41c1924d934b159 retrieved 2026-12-20T10:58:43Z"
         },
         "reservoirs.little": {
           "observedAt": "2026-12-17",
-          "verifiedAt": "2026-12-19T10:56:56.019Z",
+          "verifiedAt": "2026-12-20T10:59:11.293Z",
           "sourceUrl": "https://www.durhamnc.gov/1225/Lake-Levels",
-          "evidence": "official-page-text sha256:d27bb636af50868cb41ed7aa041d09b96efa4705ca27848111aaaa04c720f2cf retrieved 2026-12-19T10:56:31Z"
+          "evidence": "official-page-text sha256:71c78ed38631500daf65e80897e18843a547f5d079d885daf41c1924d934b159 retrieved 2026-12-20T10:58:43Z"
         }
       }
     },
@@ -13519,11 +13519,50 @@
         "supply": "unavailable",
         "reservoirs": "unavailable"
       }
+    },
+    {
+      "date": "2026-12-20",
+      "capturedAt": "2026-12-20T10:59:11.293Z",
+      "values": {
+        "stage": 2,
+        "supply": {
+          "accessible": null,
+          "belowIntakes": null,
+          "quarry": null,
+          "total": null
+        },
+        "reservoirs": {
+          "michie": null,
+          "little": null
+        },
+        "drought": "D1 · Moderate Drought",
+        "streamflow": {
+          "flat": null,
+          "little": null
+        }
+      },
+      "retainedFields": [],
+      "quarantinedFields": [],
+      "unavailableFields": [
+        "streamflow.flat",
+        "streamflow.little",
+        "supply.accessible",
+        "supply.belowIntakes",
+        "supply.quarry",
+        "supply.total",
+        "reservoirs.michie",
+        "reservoirs.little"
+      ],
+      "measurementKinds": {
+        "streamflow": "USGS daily mean",
+        "supply": "unavailable",
+        "reservoirs": "unavailable"
+      }
     }
   ],
   "coverage": {
     "startsOn": "2026-03-01",
-    "through": "2026-12-19",
+    "through": "2026-12-20",
     "note": "Permanent daily archive. USGS daily means and weekly USDM county categories fill the historical record. City supply and reservoir values appear only on their official observation dates; unavailable dates remain null and are not forward-filled.",
     "sources": [
       {
@@ -13842,11 +13881,11 @@
     {
       "value": 58,
       "observedAt": "2026-12-17",
-      "verifiedAt": "2026-12-19T10:56:56.019Z",
+      "verifiedAt": "2026-12-20T10:59:11.293Z",
       "sourceUrl": "https://www.durhamnc.gov/1061/Durham-Saves-Water",
       "sourceEvidence": {
-        "retrievedAt": "2026-12-19T10:56:31Z",
-        "sha256": "3f4466962c1a987f32601fdc5c276f34c6614108d5ed832d4e142bb64c0e21b2"
+        "retrievedAt": "2026-12-20T10:58:43Z",
+        "sha256": "525b43f5a64765a11acbe62332857e0cbfeebe806e21fa8e859a4a31502a1adc"
       }
     }
   ],
