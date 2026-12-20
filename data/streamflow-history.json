@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "updatedAt": "2026-12-19T10:56:56.019Z",
+  "updatedAt": "2026-12-20T10:59:11.293Z",
   "stations": {
     "flat": {
       "site": "02085500",
@@ -2212,7 +2212,7 @@
         "status": "stale",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
         "verifiedAt": "2026-12-18T11:04:04.324Z",
-        "checkedAt": "2026-12-19T10:56:56.019Z",
+        "checkedAt": "2026-12-20T10:59:11.293Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -4781,7 +4781,7 @@
         ],
         "note": "The ten-year USGS average could not be refreshed: fetch failed"
       },
-      "checkedAt": "2026-12-19T10:56:56.019Z",
+      "checkedAt": "2026-12-20T10:59:11.293Z",
       "note": "The USGS year comparison could not be refreshed: fetch failed"
     },
     "little": {
@@ -6993,7 +6993,7 @@
         "status": "stale",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
         "verifiedAt": "2026-12-17T11:04:23.945Z",
-        "checkedAt": "2026-12-19T10:56:56.019Z",
+        "checkedAt": "2026-12-20T10:59:11.293Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -9562,8 +9562,8 @@
         ],
         "note": "The ten-year USGS average could not be refreshed: fetch failed"
       },
-      "checkedAt": "2026-12-19T10:56:56.019Z",
-      "note": "The USGS year comparison could not be refreshed: fetch failed"
+      "checkedAt": "2026-12-20T10:59:11.293Z",
+      "note": "The USGS year comparison could not be refreshed: Request timed out after 15000 ms"
     }
   }
 }
