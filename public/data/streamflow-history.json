@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "year": 2026,
-  "updatedAt": "2026-12-20T10:59:11.293Z",
+  "updatedAt": "2026-12-21T11:01:47.174Z",
   "stations": {
     "flat": {
       "site": "02085500",
       "name": "Flat River",
-      "status": "stale",
+      "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/02085500/",
       "historicalPeriod": "1926–2026",
-      "verifiedAt": "2026-12-18T11:04:04.324Z",
+      "verifiedAt": "2026-12-21T11:01:47.174Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -2119,19 +2119,19 @@
         },
         {
           "date": "2026-12-18",
-          "currentYear": null,
+          "currentYear": 60.7,
           "historicalMean": 123,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-19",
-          "currentYear": null,
+          "currentYear": 44.5,
           "historicalMean": 119,
           "historicalSampleYears": 101
         },
         {
           "date": "2026-12-20",
-          "currentYear": null,
+          "currentYear": 34.2,
           "historicalMean": 93,
           "historicalSampleYears": 101
         },
@@ -2209,10 +2209,10 @@
         "endsOn": "2025-12-31",
         "site": "02085500",
         "units": "ft³/s",
-        "status": "stale",
+        "status": "fresh",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
-        "verifiedAt": "2026-12-18T11:04:04.324Z",
-        "checkedAt": "2026-12-20T10:59:11.293Z",
+        "verifiedAt": "2026-12-21T11:01:47.174Z",
+        "checkedAt": "2026-12-21T11:01:47.174Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -4778,19 +4778,17 @@
             "expectedCount": 10,
             "provisionalCount": 0
           }
-        ],
-        "note": "The ten-year USGS average could not be refreshed: fetch failed"
+        ]
       },
-      "checkedAt": "2026-12-20T10:59:11.293Z",
-      "note": "The USGS year comparison could not be refreshed: fetch failed"
+      "checkedAt": "2026-12-21T11:01:47.174Z"
     },
     "little": {
       "site": "0208521324",
       "name": "Little River",
-      "status": "stale",
+      "status": "fresh",
       "sourceUrl": "https://waterdata.usgs.gov/monitoring-location/0208521324/",
       "historicalPeriod": "1988–2026",
-      "verifiedAt": "2026-12-18T11:04:04.324Z",
+      "verifiedAt": "2026-12-21T11:01:47.174Z",
       "days": [
         {
           "date": "2026-01-01",
@@ -6900,19 +6898,19 @@
         },
         {
           "date": "2026-12-18",
-          "currentYear": null,
+          "currentYear": 20.2,
           "historicalMean": 75,
           "historicalSampleYears": 39
         },
         {
           "date": "2026-12-19",
-          "currentYear": null,
+          "currentYear": 13.6,
           "historicalMean": 50,
           "historicalSampleYears": 39
         },
         {
           "date": "2026-12-20",
-          "currentYear": null,
+          "currentYear": 9.8,
           "historicalMean": 48,
           "historicalSampleYears": 39
         },
@@ -6990,10 +6988,10 @@
         "endsOn": "2025-12-31",
         "site": "0208521324",
         "units": "ft³/s",
-        "status": "stale",
+        "status": "fresh",
         "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
-        "verifiedAt": "2026-12-17T11:04:23.945Z",
-        "checkedAt": "2026-12-20T10:59:11.293Z",
+        "verifiedAt": "2026-12-21T11:01:47.174Z",
+        "checkedAt": "2026-12-21T11:01:47.174Z",
         "observationCount": 3651,
         "provisionalCount": 0,
         "days": [
@@ -9559,11 +9557,9 @@
             "expectedCount": 10,
             "provisionalCount": 0
           }
-        ],
-        "note": "The ten-year USGS average could not be refreshed: fetch failed"
+        ]
       },
-      "checkedAt": "2026-12-20T10:59:11.293Z",
-      "note": "The USGS year comparison could not be refreshed: Request timed out after 15000 ms"
+      "checkedAt": "2026-12-21T11:01:47.174Z"
     }
   }
 }
