@@ -1,27 +1,6 @@
 [
   {
     "metrics": [
-      "supply.accessible",
-      "supply.belowIntakes",
-      "supply.quarry",
-      "supply.total"
-    ],
-    "sourceUrl": "https://www.durhamnc.gov/1214/Current-Data",
-    "reason": "No recognizable official date was present",
-    "receivedAt": "2026-10-23T10:04:32.962Z",
-    "disposition": "rejected; last-known-good value preserved"
-  },
-  {
-    "metrics": [
-      "rainfallForecast"
-    ],
-    "sourceUrl": "https://www.wpc.ncep.noaa.gov/qpf/day1-7.shtml",
-    "reason": "Durham: NOAA forecast coverage is unavailable",
-    "receivedAt": "2026-10-23T10:04:32.962Z",
-    "disposition": "rejected; last-known-good forecast preserved"
-  },
-  {
-    "metrics": [
       "rainfallForecast"
     ],
     "sourceUrl": "https://www.wpc.ncep.noaa.gov/qpf/day1-7.shtml",
@@ -954,5 +933,23 @@
     "reason": "The USGS year comparison could not be refreshed: Request timed out after 15000 ms",
     "receivedAt": "2026-12-22T11:03:30.299Z",
     "disposition": "rejected; last-known-good year comparison preserved"
+  },
+  {
+    "metrics": [
+      "streamflowHistory.flat.tenYearAverage"
+    ],
+    "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=02085500&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
+    "reason": "Request timed out after 15000 ms",
+    "receivedAt": "2026-12-23T11:00:50.713Z",
+    "disposition": "rejected; last-known-good ten-year average preserved"
+  },
+  {
+    "metrics": [
+      "streamflowHistory.little.tenYearAverage"
+    ],
+    "sourceUrl": "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=0208521324&startDT=2016-01-01&endDT=2025-12-31&parameterCd=00060&statCd=00003&siteStatus=all",
+    "reason": "Request timed out after 15000 ms",
+    "receivedAt": "2026-12-23T11:00:50.713Z",
+    "disposition": "rejected; last-known-good ten-year average preserved"
   }
 ]
